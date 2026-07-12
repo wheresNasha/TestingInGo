@@ -257,3 +257,10 @@ Config file: `config/orders.yaml`. Env override prefix: `ORDERS_` (e.g. `ORDERS_
 - [testify](https://github.com/stretchr/testify) — assertions
 - [Ginkgo v2](https://onsi.github.io/ginkgo/) + [Gomega](https://onsi.github.io/gomega/) — BDD specs
 - [Viper](https://github.com/spf13/viper) — configuration
+
+## Youtube References
+
+- [Go testing using Table Driven test](https://youtu.be/IqY15Py2N9g?si=vG2jRdx__tLTm7Kd)
+- [BDD Ginkgo + Gomega Testing ](https://youtu.be/Z2x7YrDWrA0?si=oi80gpV27xkvLSaG)
+
+
