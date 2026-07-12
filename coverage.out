@@ -1,0 +1,10 @@
+mode: set
+github.com/cohesity/go-test-patterns/pkg/pricing/discount.go:18.61,19.15 1 1
+github.com/cohesity/go-test-patterns/pkg/pricing/discount.go:19.15,21.3 1 0
+github.com/cohesity/go-test-patterns/pkg/pricing/discount.go:22.2,22.34 1 1
+github.com/cohesity/go-test-patterns/pkg/pricing/discount.go:22.34,24.3 1 1
+github.com/cohesity/go-test-patterns/pkg/pricing/discount.go:25.2,25.39 1 1
+github.com/cohesity/go-test-patterns/pkg/pricing/discount.go:42.40,46.2 3 1
+github.com/cohesity/go-test-patterns/pkg/pricing/discount.go:48.56,52.2 3 1
+github.com/cohesity/go-test-patterns/pkg/pricing/discount.go:54.57,59.2 4 1
+github.com/cohesity/go-test-patterns/pkg/pricing/discount.go:62.62,64.2 1 0

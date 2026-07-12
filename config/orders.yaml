@@ -1,0 +1,3 @@
+# Production config: 8% tax, free shipping at $100+.
+tax_rate: 0.08
+free_ship_above: 100.0
