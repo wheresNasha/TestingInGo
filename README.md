@@ -262,5 +262,6 @@ Config file: `config/orders.yaml`. Env override prefix: `ORDERS_` (e.g. `ORDERS_
 
 - [Go testing using Table Driven test](https://youtu.be/IqY15Py2N9g?si=vG2jRdx__tLTm7Kd)
 - [BDD Ginkgo + Gomega Testing ](https://youtu.be/Z2x7YrDWrA0?si=oi80gpV27xkvLSaG)
+- [Artcile on Testing in Go](https://medium.com/@rosgluk/go-unit-testing-structure-best-practices-fa73fd4dc2b6)
 
 
